@@ -1,0 +1,4 @@
+etl:
+  source: s3
+  batchSize: 1000
+
